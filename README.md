@@ -34,3 +34,5 @@ The development period spans 2015–16 through 2022–23. Each of five outer val
 Start with `reports/shot_selection/final/comparison.csv`. The selected two-weight rule is `stage_nested`. Its weights are stored in `frozen.json`. In `intervals.csv`, positive differences favor the selected rule. Intervals resample whole series within each season. The descriptive four-game tensor never enters the predictors.
 
 The pipeline writes plots to `reports/figures/` and `reports/shot_selection/game_errors.pdf`. The generated settings lock rejects a changed selection on rerun so that a new experiment cannot silently replace it.
+
+The evaluation stage also writes `reports/shot_selection/final/training_errors.csv`. Its train column scores the final fits on the same 1,062 development observations used for fitting. Validation scores are chronological out-of-fold predictions. Only the validation scores were used for model selection.

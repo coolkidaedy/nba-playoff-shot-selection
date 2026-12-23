@@ -24,6 +24,7 @@ validate:
 evaluate:
 	$(RUN).freeze_shot_selection
 	$(RUN).evaluate
+	$(RUN).training_errors
 
 figures:
 	$(RUN).unsupervised
